@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fatima Usman — Web Developer</title>
+  <meta name="description" content="Portfolio of Fatima Usman — Web development, projects, contact." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#7c3aed}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#071026 0%,var(--bg) 100%);color:#e6eef8;line-height:1.5}
+    .container{max-width:980px;margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .avatar{width:84px;height:84px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#3b82f6);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:32px;color:white}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:20px}
+    @media(min-width:880px){.grid{grid-template-columns:2fr 1fr}}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{padding:8px 10px;background:rgba(255,255,255,0.03);border-radius:8px;font-size:14px;color:var(--muted)}
+    .projects{display:flex;flex-direction:column;gap:12px}
+    .project{padding:12px;border-radius:8px;background:rgba(255,255,255,0.02);border:1px solid rgba(0,0,0,0.2)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#06b6d4);color:white}
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:14px}
+    .contact-list{display:flex;flex-direction:column;gap:8px}
+    a.social{color:var(--muted);text-decoration:none}
+    .top-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">FU</div>
+      <div>
+        <h1>Fatima Usman</h1>
+        <p class="lead">Web Developer — Pre-Engineering background. I design & build responsive websites and small web apps.</p>
+        <div class="top-links">
+          <a class="btn btn-primary" href="#contact">Contact</a>
+          <a class="btn" href="#projects" style="background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted)">Projects</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>About Me</h2>
+        <p style="color:var(--muted);margin-top:6px">I am a passionate web developer with a background in Pre-Engineering. I specialize in creating responsive and user-friendly websites using modern web technologies. My goal is to deliver high-quality web solutions that meet client needs and enhance user experience.</p>
+
+        <h3 style="margin-top:16px">Skills</h3>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">Responsive Design</span>
+          <span class="skill">Bootstrap / Tailwind</span>
+          <span class="skill">Git & GitHub</span>
+        </div>
+
+        <h3 style="margin-top:18px">Experience</h3>
+        <p style="color:var(--muted)">Freelance web projects — client work creating landing pages, portfolio sites, and small business websites.</p>
+
+        <h3 style="margin-top:18px" id="projects">Selected Projects</h3>
+        <div class="projects">
+          <div class="project">
+            <strong>Project 1 — Personal Portfolio</strong>
+            <p style="color:var(--muted);margin:6px 0">A responsive single-page portfolio built with plain HTML/CSS/JS.</p>
+          </div>
+          <div class="project">
+            <strong>Project 2 — Small Business Site</strong>
+            <p style="color:var(--muted);margin:6px 0">Landing page for a local business with contact form and gallery.</p>
+          </div>
+        </div>
+
+      </section>
+
+      <aside class="card">
+        <h3>Contact</h3>
+        <div class="contact-list">
+          <div><strong>Email:</strong> <a href="mailto:soomrofatima2005@gmail.com" class="social">soomrofatima2005@gmail.com</a></div>
+          <div><strong>Location:</strong> Karachi, Pakistan</div>
+          <div><strong>Availability:</strong> Freelance / Part-time</div>
+        </div>
+
+        <h3 style="margin-top:14px">Certificates</h3>
+        <p style="color:var(--muted)">Certificates available for the skills listed on request.</p>
+
+        <h3 style="margin-top:14px">Quick actions</h3>
+        <div style="margin-top:8px;display:flex;flex-direction:column;gap:8px">
+          <a class="btn btn-primary" href="mailto:soomrofatima2005@gmail.com?subject=Portfolio%20Enquiry">Email Me</a>
+          <a class="btn" href="#" onclick="downloadCV()">Download CV</a>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      <p>Made with ❤ by Fatima Usman — <a href="mailto:soomrofatima2005@gmail.com" style="color:inherit;text-decoration:underline">soomrofatima2005@gmail.com</a></p>
+    </footer>
+  </div>
+
+  <script>
+    function downloadCV(){
+      const blob = new Blob(['Fatima Usman\nWeb Developer\nEmail: soomrofatima2005@gmail.com\n\nSkills: HTML, CSS, JavaScript, Responsive Design'],{type:'text/plain'});
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'Fatima-Usman-CV.txt';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+  </script>
+</body>
+</html>
